@@ -1,0 +1,33 @@
+[
+    {
+      "task_id": 101,
+      "user_id": 1001,
+      "task_type": "support",
+      "description": "Customer reports urgent payment failure issue",
+      "metadata": {
+        "priority": "high",
+        "channel": "email"
+      }
+    },
+    {
+      "task_id": 102,
+      "user_id": 1002,
+      "task_type": "analytics",
+      "description": "Generate Q3 sales report with trend analysis",
+      "metadata": {
+        "region": "EMEA",
+        "format": "pdf"
+      }
+    },
+    {
+      "task_id": 103,
+      "user_id": 1003,
+      "task_type": "document",
+      "description": "Process scanned invoice and extract key fields",
+      "metadata": {
+        "file_type": "image",
+        "sensitivity": "confidential"
+      }
+    }
+  ]
+  
